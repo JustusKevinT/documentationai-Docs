@@ -1,0 +1,80 @@
+{
+  "name": "Justus Kevin Documentation",
+  "initialRoute": "introduction",
+  "colors": {
+    "light": {
+      "brand": "#3B82F6",
+      "heading": "#1a1a1a",
+      "text": "#374151"
+    },
+    "dark": {
+      "brand": "#1B53A8",
+      "heading": "#f2f2f2",
+      "text": "#c1c1c1"
+    }
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "icon": "book",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "icon": "rocket",
+            "pages": [
+              {
+                "title": "Introduction",
+                "path": "introduction",
+                "icon": "star"
+              },
+              {
+                "title": "Getting Started",
+                "path": "getting-started",
+                "icon": "zap"
+              }
+            ]
+          },
+          {
+            "group": "Guides",
+            "icon": "book-open",
+            "pages": [
+              {
+                "title": "Guides",
+                "path": "guides",
+                "icon": "book"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "icon": "code",
+        "groups": [
+          {
+            "group": "API Documentation",
+            "pages": [
+              {
+                "title": "API Reference",
+                "path": "api-reference",
+                "icon": "api"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Support",
+        "icon": "help-circle",
+        "pages": [
+          {
+            "title": "Troubleshooting",
+            "path": "troubleshooting",
+            "icon": "alert-triangle"
+          }
+        ]
+      }
+    ]
+  }
+}

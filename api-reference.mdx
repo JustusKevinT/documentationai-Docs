@@ -1,0 +1,55 @@
+---
+title: "API Reference"
+---
+
+<Callout kind="info">
+  Explore the API endpoints to integrate with Justus Kevin Documentation.
+</Callout>
+
+## Endpoints
+
+Our API offers comprehensive endpoints to manage your documentation programmatically:
+
+### List Projects
+
+```http
+GET /api/projects
+```
+
+Fetch a list of all your projects. Use query parameters to filter the results.
+
+### Create Project
+
+```http
+POST /api/projects
+```
+
+Create a new project by sending a JSON object with the required fields.
+
+### Get Project Details
+
+```http
+GET /api/projects/{projectId}
+```
+
+Retrieve detailed information about a specific project using its ID.
+
+## Authentication
+
+All API requests require authentication. Use your API key to authenticate requests.
+
+<CodeGroup tabs="JavaScript,Python">
+  ```javascript
+  const response = await fetch('/api/projects', {
+    method: 'GET',
+    headers: {
+      'Authorization': 'Bearer YOUR_API_KEY'
+    }
+  });
+  ```
+  ```python
+  import requests
+  response = requests.get('/api/projects', headers={'Authorization': 'Bearer YOUR_API_KEY'})
+  ```
+</CodeGroup>
+
